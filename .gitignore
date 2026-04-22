@@ -1,0 +1,56 @@
+# General
+node_modules/
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.watchmanconfig
+.metro-health-check*
+
+# React Native
+*.log
+*.js.map
+*.bundle
+*.assets
+/index.bundle
+/android/app/src/main/assets/index.android.bundle
+/ios/main.jsbundle
+/ios/main.jsbundle.meta
+
+# Android
+android/build/
+android/app/build/
+android/.gradle/
+android/app/.cxx/
+android/local.properties
+*.jks
+*.keystore
+!android/gradlew
+!android/gradlew.bat
+
+# iOS
+ios/Pods/
+ios/build/
+ios/DeritedData/
+ios/*.xcworkspace
+ios/.xcode.env.local
+!ios/*.xcworkspace/contents.xcworkspacedata
+
+# CocoaPods
+/ios/Podfile.lock
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Testing
+coverage/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.bundle
+vendor/bundle
